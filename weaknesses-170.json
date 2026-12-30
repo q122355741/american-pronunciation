@@ -1,0 +1,1192 @@
+[
+  {
+    "id": "029",
+    "english": "Absolutely.",
+    "meaning": "絕對地、完全地",
+    "priority": "P3",
+    "category": "單字"
+  },
+  {
+    "id": "032",
+    "english": "Already.",
+    "meaning": "已經。",
+    "priority": "P3",
+    "category": "單字"
+  },
+  {
+    "id": "077",
+    "english": "Basically…",
+    "meaning": "基本上…",
+    "priority": "P3",
+    "category": "單字"
+  },
+  {
+    "id": "139",
+    "english": "Means",
+    "meaning": "手段、方法、財力",
+    "priority": "P3",
+    "category": "單字"
+  },
+  {
+    "id": "143",
+    "english": "Probably",
+    "meaning": "大概、很可能(75% 機率)",
+    "priority": "P3",
+    "category": "單字"
+  },
+  {
+    "id": "150",
+    "english": "Description",
+    "meaning": "描述 Description (n.) 名詞：描述、說明、描寫 Describe (…",
+    "priority": "P3",
+    "category": "單字"
+  },
+  {
+    "id": "151",
+    "english": "Complete",
+    "meaning": "完成 com康-pleteㄆ力特",
+    "priority": "P3",
+    "category": "單字"
+  },
+  {
+    "id": "152",
+    "english": "Calibration",
+    "meaning": "校準(儀器、設備、測量系統) li的i弱化音",
+    "priority": "P3",
+    "category": "單字"
+  },
+  {
+    "id": "153",
+    "english": "Concentration",
+    "meaning": "濃度",
+    "priority": "P3",
+    "category": "單字"
+  },
+  {
+    "id": "154",
+    "english": "Current",
+    "meaning": "當前的 u弱化音",
+    "priority": "P3",
+    "category": "單字"
+  },
+  {
+    "id": "155",
+    "english": "Acquisition",
+    "meaning": "獲得",
+    "priority": "P3",
+    "category": "單字"
+  },
+  {
+    "id": "156",
+    "english": "Processing",
+    "meaning": "處理中(數據)",
+    "priority": "P3",
+    "category": "單字"
+  },
+  {
+    "id": "157",
+    "english": "Electronics",
+    "meaning": "電子元件 E-le-c-tro-ni-cs",
+    "priority": "P3",
+    "category": "單字"
+  },
+  {
+    "id": "159",
+    "english": "Consumables",
+    "meaning": "耗材 重音不在con因此唸/kən/ 肯",
+    "priority": "P3",
+    "category": "單字"
+  },
+  {
+    "id": "160",
+    "english": "Sort",
+    "meaning": "排序、分類",
+    "priority": "P3",
+    "category": "單字"
+  },
+  {
+    "id": "161",
+    "english": "Display",
+    "meaning": "顯示",
+    "priority": "P3",
+    "category": "單字"
+  },
+  {
+    "id": "162",
+    "english": "Hide",
+    "meaning": "隱藏",
+    "priority": "P3",
+    "category": "單字"
+  },
+  {
+    "id": "163",
+    "english": "Default",
+    "meaning": "預設 e弱化。au, aw, al,oughㄚ與ㄛ之間的音 (開口稍大的 /ɔ/)",
+    "priority": "P3",
+    "category": "單字"
+  },
+  {
+    "id": "164",
+    "english": "Custom",
+    "meaning": "客製化的、海關、傳統習俗 t\"o\"弱化音",
+    "priority": "P3",
+    "category": "單字"
+  },
+  {
+    "id": "165",
+    "english": "Advance",
+    "meaning": "進階",
+    "priority": "P3",
+    "category": "單字"
+  },
+  {
+    "id": "166",
+    "english": "Properties",
+    "meaning": "屬性 ㄆㄨㄚ ㄆㄛ˙(弱音)",
+    "priority": "P3",
+    "category": "單字"
+  },
+  {
+    "id": "167",
+    "english": "Preference",
+    "meaning": "偏好 Pre fe弱化 ren ce",
+    "priority": "P3",
+    "category": "單字"
+  },
+  {
+    "id": "168",
+    "english": "Progress",
+    "meaning": "進度",
+    "priority": "P3",
+    "category": "單字"
+  },
+  {
+    "id": "169",
+    "english": "Indicator",
+    "meaning": "指標、指示器、方向燈 /ˈɪn.də.keɪ.t̬ɚ/",
+    "priority": "P3",
+    "category": "單字"
+  },
+  {
+    "id": "170",
+    "english": "Pause",
+    "meaning": "暫停 au, aw, al ㄛ (開口稍大的 /ɔ/)",
+    "priority": "P3",
+    "category": "單字"
+  },
+  {
+    "id": "171",
+    "english": "Invalid",
+    "meaning": "無效的 In-（變形：Im- / Ir- / Il-） ➔ 有兩種意思「A：不、非、…",
+    "priority": "P3",
+    "category": "單字"
+  },
+  {
+    "id": "172",
+    "english": "Active",
+    "meaning": "啟用中(狀態類)",
+    "priority": "P3",
+    "category": "單字"
+  },
+  {
+    "id": "173",
+    "english": "Inactive",
+    "meaning": "未啟用(狀態類)",
+    "priority": "P3",
+    "category": "單字"
+  },
+  {
+    "id": "174",
+    "english": "Disabled",
+    "meaning": "停用(開關動作類)",
+    "priority": "P3",
+    "category": "單字"
+  },
+  {
+    "id": "175",
+    "english": "Stable",
+    "meaning": "穩定",
+    "priority": "P3",
+    "category": "單字"
+  },
+  {
+    "id": "176",
+    "english": "Abnormal",
+    "meaning": "異常 單字開頭是 ab-，通常都帶有「遠離、偏離正常軌道、去掉」的邏輯",
+    "priority": "P3",
+    "category": "單字"
+  },
+  {
+    "id": "177",
+    "english": "Critical",
+    "meaning": "關鍵的、嚴重的、批判性的",
+    "priority": "P3",
+    "category": "單字"
+  },
+  {
+    "id": "008",
+    "english": "How’s it going?",
+    "meaning": "最近好嗎？問「狀態」",
+    "priority": "P1",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "024",
+    "english": "I’m okay with that.",
+    "meaning": "這我可以接受。（非首選，但尚可接受）。",
+    "priority": "P1",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "030",
+    "english": "Not really.",
+    "meaning": "不算是",
+    "priority": "P1",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "031",
+    "english": "Kind of.",
+    "meaning": "好像有點、稍微。(介於是與不是之間)",
+    "priority": "P1",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "066",
+    "english": "That’s true.",
+    "meaning": "確實如此。(客觀事實)",
+    "priority": "P1",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "067",
+    "english": "I didn’t think of that.",
+    "meaning": "我沒想到這點。",
+    "priority": "P1",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "069",
+    "english": "Come to think of it.",
+    "meaning": "仔細想來、話說回來",
+    "priority": "P1",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "079",
+    "english": "That’s about it.",
+    "meaning": "差不多就這些。 (資訊畫界 / 俐落總結)",
+    "priority": "P1",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "020",
+    "english": "I’m not sure yet.",
+    "meaning": "我還不確定。",
+    "priority": "P2",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "035",
+    "english": "For now.",
+    "meaning": "暫時。",
+    "priority": "P2",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "036",
+    "english": "I’ll let you know.",
+    "meaning": "我會再告訴你/通知你",
+    "priority": "P2",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "045",
+    "english": "I’m not in a hurry.",
+    "meaning": "我不趕時間。",
+    "priority": "P2",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "056",
+    "english": "I’ll figure it out.",
+    "meaning": "我會想辦法的。",
+    "priority": "P2",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "057",
+    "english": "I’ll deal with it.",
+    "meaning": "我會處理。(強調「面對、處理」棘手問題)",
+    "priority": "P2",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "086",
+    "english": "We’ll figure it out later.",
+    "meaning": "我們之後再想辦法。",
+    "priority": "P2",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "088",
+    "english": "A lot has been going on.",
+    "meaning": "最近發生很多事情。",
+    "priority": "P2",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "091",
+    "english": "I’m still getting used to it.",
+    "meaning": "我還在適應中。",
+    "priority": "P2",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "092",
+    "english": "It takes some getting used to.",
+    "meaning": "這需要適應一下。",
+    "priority": "P2",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "093",
+    "english": "I’m starting to get the hang of it.",
+    "meaning": "我開始抓到訣竅了。",
+    "priority": "P2",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "097",
+    "english": "I’m still figuring things out.",
+    "meaning": "我還在摸索。",
+    "priority": "P2",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "100",
+    "english": "Let me think it through.",
+    "meaning": "讓我仔細想想。",
+    "priority": "P2",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "109",
+    "english": "This works for me.",
+    "meaning": "這對我來說可行。",
+    "priority": "P2",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "118",
+    "english": "If that works for you.",
+    "meaning": "如果你方便的話。",
+    "priority": "P2",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "119",
+    "english": "If that’s okay with you.",
+    "meaning": "如果你沒問題的話。",
+    "priority": "P2",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "120",
+    "english": "I can work with that.",
+    "meaning": "我可以配合。",
+    "priority": "P2",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "126",
+    "english": "We can talk it through.",
+    "meaning": "我們可以好好討論這件事。",
+    "priority": "P2",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "128",
+    "english": "No need to get back to me right away.",
+    "meaning": "不用立刻回覆我。",
+    "priority": "P2",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "130",
+    "english": "Let me know when you’re ready.",
+    "meaning": "你準備好了再跟我說",
+    "priority": "P2",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "137",
+    "english": "You’ll know what works for you.",
+    "meaning": "你會知道什麼適合你。",
+    "priority": "P2",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "004",
+    "english": "I'm getting off at the next stop.",
+    "meaning": "我下一站下車。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "005",
+    "english": "I'll take the check.",
+    "meaning": "我來買單。(請客)",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "017",
+    "english": "Just a moment, please.",
+    "meaning": "請稍等一下。(專業、禮貌)",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "018",
+    "english": "I just got here.",
+    "meaning": "我剛到。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "019",
+    "english": "I’ll be right back.",
+    "meaning": "我馬上回來。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "021",
+    "english": "I see what you mean.",
+    "meaning": "我懂你的意思。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "022",
+    "english": "Okay, That’s fine.",
+    "meaning": "好吧，這樣還可以。（帶有點勉強的妥協感）",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "023",
+    "english": "It’s all good.",
+    "meaning": "沒事、沒關係、一切都妥當。 (指向「事情、情況」。)",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "025",
+    "english": "Whatever works.",
+    "meaning": "任何行得通的方法都行",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "026",
+    "english": "I’ll follow your lead.",
+    "meaning": "我聽你的。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "027",
+    "english": "I’ll go with this.",
+    "meaning": "我就選這個了。(多個選項中做出了最終挑選)",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "028",
+    "english": "Sure thing.",
+    "meaning": "當然可以。(沒問題、我很樂意的服務感)",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "033",
+    "english": "Just now.",
+    "meaning": "剛才、剛剛",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "034",
+    "english": "A bit later.",
+    "meaning": "晚一點；稍後。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "037",
+    "english": "How about now?",
+    "meaning": "現在如何？(當下調整後的感受)",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "039",
+    "english": "Next time, for sure.",
+    "meaning": "下次一定。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "040",
+    "english": "I’m busy at the moment.",
+    "meaning": "我現在有點忙。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "041",
+    "english": "I’ve got something going on.",
+    "meaning": "我現在有事。(委婉拒絕或解釋無法做某事)",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "042",
+    "english": "I’m taking a day off.",
+    "meaning": "我今天請假。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "043",
+    "english": "I need some rest.",
+    "meaning": "我需要休息一下。(一段時間的休養)",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "044",
+    "english": "I’m a bit stressed.",
+    "meaning": "我有點壓力。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "046",
+    "english": "I’m fine with it.",
+    "meaning": "我沒意見。(不反對，也不介意)",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "047",
+    "english": "I can’t complain.",
+    "meaning": "我沒什麼好抱怨的。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "048",
+    "english": "Not much has changed.",
+    "meaning": "沒什麼改變 / 還是老樣子",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "049",
+    "english": "Things are going well.",
+    "meaning": "事情進行得不錯。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "050",
+    "english": "All set.",
+    "meaning": "一切就緒。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "051",
+    "english": "Let’s get started.",
+    "meaning": "我們開始吧。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "052",
+    "english": "Let’s see.",
+    "meaning": "讓我們看看。(等待結果)",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "053",
+    "english": "I’ll give it a shot.",
+    "meaning": "我會試試看。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "054",
+    "english": "I’ve got this.",
+    "meaning": "我能搞定、我明白了 (自信與掌控感，偏向表達 )",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "055",
+    "english": "I can manage.",
+    "meaning": "我能搞定/應付。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "058",
+    "english": "Thanks for letting me know.",
+    "meaning": "謝謝你讓我知道。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "059",
+    "english": "Thanks for the heads-up.",
+    "meaning": "謝謝提醒。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "060",
+    "english": "I appreciate it.",
+    "meaning": "我很感謝。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "061",
+    "english": "That means a lot to me.",
+    "meaning": "這對我意義很大。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "062",
+    "english": "I'm Happy to help.",
+    "meaning": "我很樂意幫忙。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "063",
+    "english": "No need to worry.",
+    "meaning": "不用擔心。(客觀判斷後的回應)",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "064",
+    "english": "It’s not a big deal.",
+    "meaning": "這沒什麼大不了的。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "065",
+    "english": "That’s how it is.",
+    "meaning": "事情就是這樣。(對於現實的接受)",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "068",
+    "english": "Now that you mention it.",
+    "meaning": "既然你提到了…",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "070",
+    "english": "To be honest…",
+    "meaning": "老實說",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "071",
+    "english": "In my opinion…",
+    "meaning": "依我看...",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "072",
+    "english": "From my point of view…",
+    "meaning": "從我的觀點來看…",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "073",
+    "english": "As far as I know…",
+    "meaning": "據我所知…",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "074",
+    "english": "At least for me",
+    "meaning": "至少對我來說是這樣。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "075",
+    "english": "Speaking of which…",
+    "meaning": "說到這個…",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "076",
+    "english": "That reminds me…",
+    "meaning": "這讓我想到……",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "078",
+    "english": "At the end of the day",
+    "meaning": "歸根究底",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "080",
+    "english": "That’s all for now.",
+    "meaning": "暫時就這些。(說話的內容，強調「先到此為止」)",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "081",
+    "english": "One step at a time.",
+    "meaning": "一步一步來。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "082",
+    "english": "Let’s take it easy.",
+    "meaning": "我們放輕鬆。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "083",
+    "english": "Go easy on yourself.",
+    "meaning": "對自己好一點。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "084",
+    "english": "You’ve got time.",
+    "meaning": "你還有時間。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "085",
+    "english": "Let’s keep it simple.",
+    "meaning": "讓我們保持簡單",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "090",
+    "english": "I’m getting things sorted out.",
+    "meaning": "我正在把事情梳理好。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "094",
+    "english": "It wasn’t easy at first.",
+    "meaning": "起初並不太容易。 (站在「成功」的位置談論「過去」的困難。)",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "095",
+    "english": "It got better over time.",
+    "meaning": "隨著時間推移，情況變得越來越好。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "098",
+    "english": "I’m not very familiar with it yet.",
+    "meaning": "我對它還不太熟悉。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "102",
+    "english": "I know what you’re saying.",
+    "meaning": "我懂你在說什麼。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "103",
+    "english": "I understand where you’re coming from.",
+    "meaning": "我明白你的立場。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "105",
+    "english": "I agree to some extent.",
+    "meaning": "我某種程度上同意。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "108",
+    "english": "It depends on the situation.",
+    "meaning": "這要視情況而定。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "111",
+    "english": "That’s how I see it for now.",
+    "meaning": "目前我是這樣看的。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "114",
+    "english": "Let’s leave it at that for now.",
+    "meaning": "我們現在先到此為止吧。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "115",
+    "english": "I’m not in a rush to decide.",
+    "meaning": "我不急著做決定",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "116",
+    "english": "It’s better to take it step by step.",
+    "meaning": "最好一步一步來。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "117",
+    "english": "If possible.",
+    "meaning": "如果可以的話。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "121",
+    "english": "That’s not an issue for me.",
+    "meaning": "那對我來說不是問題 (有難度的承接感)",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "122",
+    "english": "I’m good on my end.",
+    "meaning": "我這邊可以。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "125",
+    "english": "What’s your take on it?",
+    "meaning": "你對這件事的看法是什麼？",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "127",
+    "english": "Let’s go step by step.",
+    "meaning": "讓我們一步一步來。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "129",
+    "english": "Take your time to think about it.",
+    "meaning": "你慢慢想，不急。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "133",
+    "english": "Don’t push yourself too hard.",
+    "meaning": "別太勉強自己。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "135",
+    "english": "You don’t need to compare yourself.",
+    "meaning": "你不需要拿自己跟別人比較。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "136",
+    "english": "Just do your own thing.",
+    "meaning": "做你自己想做的就好。",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "140",
+    "english": "Never mind.",
+    "meaning": "算了；當我沒說、別擔心；不用介意",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "158",
+    "english": "Peripheral devices",
+    "meaning": "周邊設備 Pe ri phe ral",
+    "priority": "P3",
+    "category": "固定語塊／搭配"
+  },
+  {
+    "id": "002",
+    "english": "Do you have any hobbies?",
+    "meaning": "你有什麼興趣/嗜好嗎？",
+    "priority": "P2",
+    "category": "句型／句子建構"
+  },
+  {
+    "id": "003",
+    "english": "When does the train leave?",
+    "meaning": "火車什麼時候開？",
+    "priority": "P2",
+    "category": "句型／句子建構"
+  },
+  {
+    "id": "010",
+    "english": "How long does the tour take?",
+    "meaning": "導覽需要多長時間？",
+    "priority": "P2",
+    "category": "句型／句子建構"
+  },
+  {
+    "id": "013",
+    "english": "How long are you staying here?",
+    "meaning": "你會待在這裡多久？",
+    "priority": "P2",
+    "category": "句型／句子建構"
+  },
+  {
+    "id": "014",
+    "english": "Does this train go to the airport?",
+    "meaning": "這班火車是去機場的嗎？",
+    "priority": "P2",
+    "category": "句型／句子建構"
+  },
+  {
+    "id": "015",
+    "english": "Do you want to come with me to [place]?",
+    "meaning": "你想跟我一起去[某地]嗎？",
+    "priority": "P2",
+    "category": "句型／句子建構"
+  },
+  {
+    "id": "016",
+    "english": "Excuse me, could I have some napkins?",
+    "meaning": "不好意思，我可以拿一些餐巾紙嗎？",
+    "priority": "P2",
+    "category": "句型／句子建構"
+  },
+  {
+    "id": "087",
+    "english": "I’ve been pretty busy lately.",
+    "meaning": "我最近一直都蠻忙碌的。",
+    "priority": "P2",
+    "category": "句型／句子建構"
+  },
+  {
+    "id": "110",
+    "english": "But it might not work for everyone.",
+    "meaning": "但這可能不適用於每個人。",
+    "priority": "P2",
+    "category": "句型／句子建構"
+  },
+  {
+    "id": "123",
+    "english": "Does the timing work for you?",
+    "meaning": "時間上你可以嗎？",
+    "priority": "P2",
+    "category": "句型／句子建構"
+  },
+  {
+    "id": "124",
+    "english": "Does this arrangement work?",
+    "meaning": "這樣安排可以嗎？",
+    "priority": "P2",
+    "category": "句型／句子建構"
+  },
+  {
+    "id": "131",
+    "english": "Is this okay with you?",
+    "meaning": "這對你來說可以嗎？",
+    "priority": "P2",
+    "category": "句型／句子建構"
+  },
+  {
+    "id": "001",
+    "english": "Can you wake me up at [time]?",
+    "meaning": "你能在那[時間]叫我嗎？",
+    "priority": "P3",
+    "category": "句型／句子建構"
+  },
+  {
+    "id": "006",
+    "english": "Do you accept [the proposal] ?",
+    "meaning": "你們接受「這提議」嗎？",
+    "priority": "P3",
+    "category": "句型／句子建構"
+  },
+  {
+    "id": "007",
+    "english": "What’s your favorite place here?",
+    "meaning": "你最喜歡這裡的哪個地方？",
+    "priority": "P3",
+    "category": "句型／句子建構"
+  },
+  {
+    "id": "009",
+    "english": "Do you have any plans for tonight?",
+    "meaning": "你今晚有什麼計劃嗎？",
+    "priority": "P3",
+    "category": "句型／句子建構"
+  },
+  {
+    "id": "011",
+    "english": "What’s your plan for the weekend?",
+    "meaning": "你週末有什麼計劃？",
+    "priority": "P3",
+    "category": "句型／句子建構"
+  },
+  {
+    "id": "012",
+    "english": "how’s your day?",
+    "meaning": "你今天過得怎麼樣？( 現在式 。)",
+    "priority": "P3",
+    "category": "句型／句子建構"
+  },
+  {
+    "id": "038",
+    "english": "Is now a good time?",
+    "meaning": "現在方便嗎？",
+    "priority": "P3",
+    "category": "句型／句子建構"
+  },
+  {
+    "id": "089",
+    "english": "I’m adjusting my pace.",
+    "meaning": "我正在調整節奏。",
+    "priority": "P3",
+    "category": "句型／句子建構"
+  },
+  {
+    "id": "096",
+    "english": "I haven’t done this before.",
+    "meaning": "我以前沒做過這個。",
+    "priority": "P3",
+    "category": "句型／句子建構"
+  },
+  {
+    "id": "099",
+    "english": "I kind of get it, but I’m not sure.",
+    "meaning": "我有一點懂，但不確定。",
+    "priority": "P3",
+    "category": "句型／句子建構"
+  },
+  {
+    "id": "101",
+    "english": "I need some time to process it.",
+    "meaning": "我需要一些時間來消化這件事。",
+    "priority": "P3",
+    "category": "句型／句子建構"
+  },
+  {
+    "id": "104",
+    "english": "I see it a bit differently.",
+    "meaning": "我看這件事的角度有點不同。",
+    "priority": "P3",
+    "category": "句型／句子建構"
+  },
+  {
+    "id": "106",
+    "english": "We’re looking at it from different angles.",
+    "meaning": "我們看事情的角度不同。",
+    "priority": "P3",
+    "category": "句型／句子建構"
+  },
+  {
+    "id": "107",
+    "english": "There’s probably no single right answer to this.",
+    "meaning": "這很可能沒有唯一的正確答案。",
+    "priority": "P3",
+    "category": "句型／句子建構"
+  },
+  {
+    "id": "112",
+    "english": "I'm keeping things flexible for now",
+    "meaning": "我目前先保留一點彈性空間。",
+    "priority": "P3",
+    "category": "句型／句子建構"
+  },
+  {
+    "id": "113",
+    "english": "I want to observe a bit more.",
+    "meaning": "我想再多觀察一下。",
+    "priority": "P3",
+    "category": "句型／句子建構"
+  },
+  {
+    "id": "132",
+    "english": "Is this a bit rushed?",
+    "meaning": "會不會有點趕？",
+    "priority": "P3",
+    "category": "句型／句子建構"
+  },
+  {
+    "id": "134",
+    "english": "You’re already doing well.",
+    "meaning": "你已經做得很好了。",
+    "priority": "P3",
+    "category": "句型／句子建構"
+  },
+  {
+    "id": "138",
+    "english": "This matters more to me right now.",
+    "meaning": "這件事現在對我來說更重要。",
+    "priority": "P3",
+    "category": "句型／句子建構"
+  },
+  {
+    "id": "178",
+    "english": "me",
+    "meaning": "(2)：「我」的受格是 ________。",
+    "priority": "P2",
+    "category": "文法測驗"
+  }
+]
