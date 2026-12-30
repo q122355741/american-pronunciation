@@ -1,10 +1,9 @@
 // American English speech recognition backend (lang=en-US).
 // Accepts raw 16 kHz mono signed-16-bit PCM in the request body.
-// The default key below is the public Chromium client key shipped in
-// open-source Chromium, not a private credential; override it with
-// GOOGLE_SPEECH_API_KEY (Vercel environment variable) if desired.
-// Audio is forwarded for recognition only; nothing is stored or logged here.
-const DEFAULT_KEY = 'AIzaSyBOti4mM-6x9WDnZIjIeyEU21OpBXqWBgw';
+// The speech API key is read ONLY from the GOOGLE_SPEECH_API_KEY
+// environment variable (set in Vercel project settings). No key is
+// hardcoded here: even public client keys trip GitHub secret scanning
+// when committed to a public repo (learned 2026-12-30).
 
 export const config = { api: { bodyParser: false } };
 
@@ -21,7 +20,8 @@ export default async function handler(req, res) {
     const pcm = Buffer.concat(chunks);
     if (pcm.length < 3200) return res.status(400).json({ error: '錄音太短，請唸完整句再停止。' });
 
-    const key = process.env.GOOGLE_SPEECH_API_KEY || DEFAULT_KEY;
+    const key = process.env.GOOGLE_SPEECH_API_KEY;
+    if (!key) return res.status(502).json({ error: '辨識服務尚未設定完成，請稍後再試。' });
     const url = `https://www.google.com/speech-api/v2/recognize?output=json&lang=en-US&key=${key}`;
     const r = await fetch(url, {
       method: 'POST',
